@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Dark-first enterprise navy & charcoal palette */
+  :root,
+  .dark {
+    --background: 222 39% 6%;
+    --surface: 221 34% 9%;
+    --surface-elevated: 220 30% 12%;
+    --surface-subtle: 221 32% 10%;
+    --foreground: 213 31% 93%;
+    --card: 221 34% 9%;
+    --card-foreground: 213 31% 93%;
+    --popover: 220 32% 11%;
+    --popover-foreground: 213 31% 93%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 26% 15%;
+    --secondary-foreground: 213 27% 88%;
+    --muted: 220 27% 13%;
+    --muted-foreground: 215 18% 60%;
+    --accent: 220 26% 16%;
+    --accent-foreground: 213 31% 95%;
+    --accent-violet: 258 90% 66%;
+    --accent-cyan: 189 94% 43%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 158 64% 45%;
+    --warning: 38 92% 54%;
+    --border: 220 24% 17%;
+    --input: 220 24% 19%;
+    --ring: 217 91% 60%;
+    --radius: 0.5rem;
+    --shadow-sm: 0 1px 2px 0 rgba(2, 6, 18, 0.45);
+    --shadow-md: 0 6px 18px -4px rgba(2, 6, 18, 0.55), 0 2px 6px -2px rgba(2, 6, 18, 0.4);
+    --shadow-lg: 0 16px 36px -8px rgba(2, 6, 18, 0.65), 0 4px 12px -2px rgba(2, 6, 18, 0.45);
+    color-scheme: dark;
+  }
+
+  /* Optional daylight theme when switched via Theme Selector */
+  .light {
+    --background: 210 25% 97%;
+    --surface: 0 0% 100%;
+    --surface-elevated: 210 20% 99%;
+    --surface-subtle: 210 22% 95%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 217 91% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 214 24% 92%;
+    --secondary-foreground: 222 47% 15%;
+    --muted: 210 24% 94%;
+    --muted-foreground: 215 16% 45%;
+    --accent: 214 25% 93%;
+    --accent-foreground: 222 47% 11%;
+    --accent-violet: 258 84% 58%;
+    --accent-cyan: 192 91% 36%;
+    --destructive: 0 78% 52%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 158 64% 36%;
+    --warning: 38 92% 45%;
+    --border: 214 24% 87%;
+    --input: 214 24% 85%;
+    --ring: 217 91% 53%;
+    --radius: 0.5rem;
+    --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+    --shadow-lg: 0 14px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 10px -2px rgba(15, 23, 42, 0.05);
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body {
+    @apply bg-background text-foreground selection:bg-primary/25 selection:text-foreground;
+  }
+}
